@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura AI — Next-Gen AI Automation Platform</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BACKGROUND GLOWING ORBS (For Glassmorphism Contrast) -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                Aura<span class="logo-accent">AI</span>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-secondary nav-btn">Get Started</a>
+                <!-- Mobile Menu Toggle Button -->
+                <button class="mobile-toggle" aria-label="Toggle navigation menu" id="mobile-toggle-btn">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION MENU -->
+    <div class="mobile-menu" id="mobile-menu-overlay">
+        <nav class="mobile-nav-links">
+            <a href="#hero" class="mobile-nav-link">Home</a>
+            <a href="#features" class="mobile-nav-link">Features</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+            <a href="#contact" class="btn btn-primary mobile-menu-btn">Get Started</a>
+        </nav>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge"><i class="fa-solid fa-bolt"></i> Aura Platform v2.0 Released</span>
+                    <h1 class="hero-title">Automate Your Business Operations with <span class="gradient-text">Artificial Intelligence</span></h1>
+                    <p class="hero-description">
+                        Streamline your workflow, integrate intelligent conversational agents, and turn your raw data into predictive assets with our unified glass-morphic AI operational interface.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary btn-glow">Start Free Trial <i class="fa-solid fa-arrow-right icon-right"></i></a>
+                        <a href="#services" class="btn btn-outline">Explore Services <i class="fa-solid fa-circle-play icon-right"></i></a>
+                    </div>
+                    <div class="hero-stats-row">
+                        <div class="hero-stat-item">
+                            <span class="stat-number">99.9%</span>
+                            <span class="stat-label">Uptime SLA</span>
+                        </div>
+                        <div class="hero-stat-item">
+                            <span class="stat-number">15M+</span>
+                            <span class="stat-label">Tasks Automated</span>
+                        </div>
+                        <div class="hero-stat-item">
+                            <span class="stat-number">4.9/5</span>
+                            <span class="stat-label">User Rating</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Abstract Mockup/Visual -->
+                <div class="hero-visual">
+                    <div class="glass-dashboard animate-float">
+                        <div class="dashboard-header">
+                            <div class="dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <div class="dashboard-search">aura-ai.com/dashboard</div>
+                        </div>
+                        <div class="dashboard-body">
+                            <div class="dashboard-sidebar">
+                                <div class="side-item active"></div>
+                                <div class="side-item"></div>
+                                <div class="side-item"></div>
+                            </div>
+                            <div class="dashboard-content-grid">
+                                <div class="dashboard-card main-chart-card">
+                                    <div class="card-header-bar">
+                                        <span class="card-title-placeholder">Automation Efficiency</span>
+                                        <span class="growth-badge">+42.8%</span>
+                                    </div>
+                                    <div class="chart-visual">
+                                        <svg viewBox="0 0 100 40" class="chart-svg">
+                                            <path d="M 0 35 Q 20 20 40 30 T 80 10 T 100 5" fill="none" stroke="url(#chart-grad)" stroke-width="3" stroke-linecap="round"></path>
+                                            <defs>
+                                                <linearGradient id="chart-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" stop-color="#8b5cf6" />
+                                                    <stop offset="100%" stop-color="#ec4899" />
+                                                </linearGradient>
+                                            </defs>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="dashboard-card small-metrics-card">
+                                    <span class="metric-label">Active Agents</span>
+                                    <span class="metric-val">12</span>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-bar-fill" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                                <div class="dashboard-card small-metrics-card">
+                                    <span class="metric-label">Server Health</span>
+                                    <span class="metric-val">99.8%</span>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-bar-fill glowing-fill" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section id="features" class="features-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Platform Features</span>
+                    <h2 class="section-title">Designed for Next-Generation Speed</h2>
+                    <p class="section-subtitle">
+                        Everything you need to orchestrate complex operations, automate routine developer tasks, and supercharge growth.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature Card 1 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon-wrapper icon-purple">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="feature-title">Smart Copilots</h3>
+                        <p class="feature-description">
+                            Custom-trained large language models tailored directly to your enterprise codebase, workflows, and historical documentation.
+                        </p>
+                        <a href="#services" class="feature-link">Learn more <i class="fa-solid fa-arrow-right icon-right"></i></a>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon-wrapper icon-pink">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3 class="feature-title">Real-time Analytics</h3>
+                        <p class="feature-description">
+                            Track optimization gains, watch live system interactions, and generate dynamic dashboards automatically in plain English.
+                        </p>
+                        <a href="#services" class="feature-link">Learn more <i class="fa-solid fa-arrow-right icon-right"></i></a>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon-wrapper icon-cyan">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="feature-title">Enterprise Security</h3>
+                        <p class="feature-description">
+                            Fully sandboxed environment options, end-to-end multi-layer data encryption, and robust SOC-2 compliance standards built-in.
+                        </p>
+                        <a href="#services" class="feature-link">Learn more <i class="fa-solid fa-arrow-right icon-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section section-padding">
+            <div class="container about-container">
+                <div class="about-visual">
+                    <div class="about-image-stack">
+                        <div class="about-image-card card-primary animate-float-delayed">
+                            <i class="fa-solid fa-brain image-card-icon"></i>
+                            <h4>Deep Learning Integrations</h4>
+                            <p>Connecting modern foundational networks straight into your SaaS stack.</p>
+                        </div>
+                        <div class="about-image-card card-secondary">
+                            <div class="stats-counter-circle">
+                                <span class="counter-num">10x</span>
+                                <span class="counter-text">Faster Flow</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="subtitle">About Us</span>
+                    <h2 class="section-title">Pushing the Boundaries of Modern Workflows</h2>
+                    <p class="section-subtitle">
+                        Founded by industry-leading computer scientists and workflow engineers, Aura AI is on a mission to democratize enterprise-grade automation.
+                    </p>
+                    <p class="about-paragraph">
+                        We believe artificial intelligence should feel natural, responsive, and invisible. By packaging complex infrastructure behind glass-like, modular layouts, teams can collaborate visually to architect complete backend pipelines in minutes.
+                    </p>
+                    <ul class="about-features-list">
+                        <li>
+                            <span class="list-icon"><i class="fa-solid fa-circle-check"></i></span>
+                            <span>No-Code pipeline construction engine</span>
+                        </li>
+                        <li>
+                            <span class="list-icon"><i class="fa-solid fa-circle-check"></i></span>
+                            <span>Pre-integrated connectors with 500+ SaaS apps</span>
+                        </li>
+                        <li>
+                            <span class="list-icon"><i class="fa-solid fa-circle-check"></i></span>
+                            <span>Zero cold-start infrastructure and scaling</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="services-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">What We Do</span>
+                    <h2 class="section-title">Our Operational Ecosystem</h2>
+                    <p class="section-subtitle">
+                        Tailor-made autonomous solutions built to scale effortlessly with your user growth and data storage requirements.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fa-solid fa-gears"></i></div>
+                        <h3 class="service-title">Workflows Automation</h3>
+                        <p class="service-description">
+                            Design self-healing processes that automatically detect bottlenecks and self-correct with neural decision loops.
+                        </p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3 class="service-title">Conversational AI</h3>
+                        <p class="service-description">
+                            Customer service representatives that execute logic, handle refund protocols, and interact dynamically like human experts.
+                        </p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3 class="service-title">Data Ingestion Engine</h3>
+                        <p class="service-description">
+                            Seamlessly process massive unstructured documents, PDF reports, audio streams, and live databases automatically.
+                        </p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3 class="service-title">Agentic Coding</h3>
+                        <p class="service-description">
+                            Autonomously write integration scripts, resolve database migration faults, and inspect API updates in real-time.
+                        </p>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3 class="service-title">Multi-Agent Systems</h3>
+                        <p class="service-description">
+                            Set departments of specialized AI agents working together, communicating over dedicated event-buses to solve objectives.
+                        </p>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fa-solid fa-user-shield"></i></div>
+                        <h3 class="service-title">Guardrails & Governance</h3>
+                        <p class="service-description">
+                            Strict token budgets, deterministic fallback triggers, and complete context filter systems preventing toxic or errant behaviors.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Client Success</span>
+                    <h2 class="section-title">Endorsed by Top-tier Technical Leaders</h2>
+                    <p class="section-subtitle">
+                        Discover how engineering and operations teams are utilizing Aura AI to automate millions of microtransactions weekly.
+                    </p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Aura AI completely revolutionized our customer support queue. Our median resolution time dropped from 3 hours to under 45 seconds while retaining a 94% satisfaction rate."
+                        </p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar avatar-1">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <div class="user-details">
+                                <h4 class="user-name">Sarah Jenkins</h4>
+                                <p class="user-role">VP of Operations, CloudFlow</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The multi-agent system orchestrator was the easiest setup we've ever experienced. Within a single afternoon, we had our sales intelligence agents feeding customized insights directly into Slack."
+                        </p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar avatar-2">
+                                <i class="fa-solid fa-user-astronaut"></i>
+                            </div>
+                            <div class="user-details">
+                                <h4 class="user-name">David Thorne</h4>
+                                <p class="user-role">Head of Engineering, MetricHQ</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Security was our paramount concern when selecting our automation platform. Aura's isolated cloud option allowed us to maintain complete SOC-2 control while leveraging cutting edge models."
+                        </p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar avatar-3">
+                                <i class="fa-solid fa-user-shield"></i>
+                            </div>
+                            <div class="user-details">
+                                <h4 class="user-name">Alaina Ruiz</h4>
+                                <p class="user-role">Chief Security Officer, Fintechly</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-box glass-card">
+                    <div class="contact-info">
+                        <span class="subtitle">Get In Touch</span>
+                        <h2 class="contact-title">Let's build something intelligent together</h2>
+                        <p class="contact-description">
+                            Schedule a specialized system consultation session with our solution architects, or begin with our free tiers directly.
+                        </p>
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-text">
+                                    <span>Support Email</span>
+                                    <strong>support@aura-ai.com</strong>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-text">
+                                    <span>Global Headquarters</span>
+                                    <strong>San Francisco, CA 94105</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out! Aura AI representatives will contact you shortly.');">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Work Email</label>
+                                    <input type="email" id="email" placeholder="john@company.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" placeholder="Acme Corp">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">What would you like to automate?</label>
+                                <textarea id="message" rows="4" placeholder="Describe your operational pipeline objectives..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full btn-glow">
+                                Request Access <i class="fa-solid fa-paper-plane icon-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                    Aura<span class="logo-accent">AI</span>
+                </a>
+                <p class="footer-tagline">Architecting invisible business pipelines powered by intelligent foundational neural systems.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-grid">
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <a href="#features">Features</a>
+                    <a href="#services">Services</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Security Guard</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">System Status</a>
+                    <a href="#">Community Forum</a>
+                    <a href="#">Release Changelogs</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <a href="#about">About Our Mission</a>
+                    <a href="#">Career Opportunities</a>
+                    <a href="#">Press Kit</a>
+                    <a href="#contact">Contact Support</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Aura AI, Inc. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">SLA Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTWEIGHT INTERACTION JAVASCRIPT (Toggle Mobile Menu & Active Class Sync) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggleBtn = document.getElementById('mobile-toggle-btn');
+            const mobileMenu = document.getElementById('mobile-menu-overlay');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+            const header = document.querySelector('.navbar-header');
+
+            // Toggle Mobile Menu
+            toggleBtn.addEventListener('click', () => {
+                const isOpen = mobileMenu.classList.contains('active');
+                if (isOpen) {
+                    mobileMenu.classList.remove('active');
+                    toggleBtn.innerHTML = '<i class="fa-solid fa-bars-staggered"></i>';
+                } else {
+                    mobileMenu.classList.add('active');
+                    toggleBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+                }
+            });
+
+            // Close menu on link click
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.remove('active');
+                    toggleBtn.innerHTML = '<i class="fa-solid fa-bars-staggered"></i>';
+                });
+            });
+
+            // Nav backdrop blur transition on scroll
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+                
+                // Sync active state of navigation links
+                const sections = document.querySelectorAll('section');
+                const navLinks = document.querySelectorAll('.nav-link');
+                
+                let currentSectionId = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 120;
+                    if (window.scrollY >= sectionTop) {
+                        currentSectionId = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${currentSectionId}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
